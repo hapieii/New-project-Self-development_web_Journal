@@ -1,0 +1,22 @@
+* {
+    padding:0%;
+    margin:0%;
+}
+body {
+    display: grid;
+    grid-template-columns: 50px 1fr 1fr;
+    grid-template-areas: 
+    "head head nav";
+}
+header {
+    grid-area: head;
+    background-color: aqua;
+}
+nav {
+    grid-area: nav;
+    background-color: azure;
+}
+footer {
+    grid-area: footer;
+    background-color: blanchedalmond;
+}
